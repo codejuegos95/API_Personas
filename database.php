@@ -2,10 +2,10 @@
  
  class DataBase 
  {
-    private $host = "localhost";
+    private $host = "shinkansen.proxy.rlwy.net";
     private $database = "dbpm01";
     private $username = "root";
-    private $password = "";
+    private $password = "mAVYzCSpjpuBFWZfdPZXqRPmprluWXfq";
 
     public $conexion;
 
